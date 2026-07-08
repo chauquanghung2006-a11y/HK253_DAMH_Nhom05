@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Lịch họp trực tuyến",
+  "description": "Hệ thống quản lý lịch họp trực tuyến, phòng họp, tài khoản người dùng và thông báo dành cho Nhân viên, Quản lý và Quản trị viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
